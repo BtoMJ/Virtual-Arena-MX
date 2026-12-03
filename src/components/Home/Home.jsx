@@ -7,7 +7,9 @@ function Home() {
     <section className="home-container">
       <img className="gamers-img" src={gamers} alt="Gamers" />
 
-      <img className="banner-img" src={banner} alt="Banner" />
+      <div className="banner-container">
+        <img className="banner-img" src={banner} alt="Banner" />
+      </div>
     </section>
   );
 }

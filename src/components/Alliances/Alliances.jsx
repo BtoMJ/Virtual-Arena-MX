@@ -8,7 +8,7 @@ function Alliances() {
   return (
     <section className="alliances-container">
       <div className="about-text">
-        <h1>ALIANZAS</h1>
+        <h2>ALIANZAS</h2>
         <p>Fabricantes de Hardware y Proveedores de Tecnología</p>
         <p>Alianzas de Entretención y Eventos en Vivo</p>
         <p>Los mejores proveedores de software y licenciamiento de contenido</p>

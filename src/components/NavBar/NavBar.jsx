@@ -52,11 +52,11 @@ function NavBar() {
             Alianzas
           </NavLink>
         </li>
-        <li>
+        {/* <li>
           <NavLink to="/contacto" end>
             Contacto
           </NavLink>
-        </li>
+        </li> */}
       </ul>
       <FloatingNav />
     </nav>
