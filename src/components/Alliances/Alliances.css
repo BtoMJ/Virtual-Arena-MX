@@ -1,42 +1,169 @@
 .alliances-container {
-  width: 80dvw;
-  height: 80dvh;
   display: flex;
-  flex-direction: row;
   align-items: center;
   justify-content: center;
   position: fixed;
-  bottom: 0;
-  left: 10dvw;
+
+  @media (320px <= width <= 480px) and (max-height: 851px) {
+    width: 90dvw;
+    height: 80dvh;
+    overflow-x: hidden;
+    flex-direction: column-reverse;
+    scrollbar-width: none; /* Firefox y navegadores modernos */
+  }
+
+  @media (320px <= width <= 480px) and (min-height: 852px) {
+    width: 90dvw;
+    height: 80dvh;
+    overflow-x: hidden;
+    flex-direction: column-reverse;
+    -ms-overflow-style: none; /* Edge antiguo / IE */
+  }
+
+  @media (481px <= width <= 767px) {
+  }
+
+  @media (768px <= width <= 1023px) {
+  }
+
+  @media (1024px <= width <= 1199px) {
+  }
+
+  @media (1200px <= width <= 1919px) {
+  }
+
+  @media (1920px <= width <= 2600px) {
+    width: 80dvw;
+    height: 80dvh;
+    bottom: 0;
+    flex-direction: row;
+    left: 10dvw;
+  }
+
+  @media (2661px <= width) {
+  }
 
   .about-text {
-    width: 45%;
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    justify-content: flex-start;
     font-size: 1rem;
     color: var(--text);
 
-    h2 {
+    @media (320px <= width <= 480px) and (max-height: 851px) {
       width: 100%;
-      font-size: 3rem;
-      margin-bottom: 2rem;
-      text-align: left;
+      align-items: center;
+      overflow-y: scroll;
+      scrollbar-width: none; /* Firefox y navegadores modernos */
+      -ms-overflow-style: none; /* Edge antiguo / IE */
+    }
+
+    @media (320px <= width <= 480px) and (min-height: 852px) {
+      width: 100%;
+      align-items: center;
+      overflow-y: scroll;
+      scrollbar-width: none; /* Firefox y navegadores modernos */
+      -ms-overflow-style: none; /* Edge antiguo / IE */
+    }
+
+    @media (481px <= width <= 767px) {
+    }
+
+    @media (768px <= width <= 1023px) {
+    }
+
+    @media (1024px <= width <= 1199px) {
+    }
+
+    @media (1200px <= width <= 1919px) {
+    }
+
+    @media (1920px <= width <= 2600px) {
+      width: 45%;
+      align-items: flex-start;
+      justify-content: flex-start;
+    }
+
+    @media (2661px <= width) {
+    }
+
+    h2 {
       color: var(--text);
       position: relative;
-      top: 20px;
       opacity: 0;
       animation: fade-up-in 2s ease-in-out forwards;
+
+      @media (320px <= width <= 480px) and (max-height: 851px) {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        top: 30px;
+        text-align: center;
+      }
+
+      @media (320px <= width <= 480px) and (min-height: 852px) {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        top: 30px;
+        text-align: center;
+      }
+
+      @media (481px <= width <= 767px) {
+      }
+
+      @media (768px <= width <= 1023px) {
+      }
+
+      @media (1024px <= width <= 1199px) {
+      }
+
+      @media (1200px <= width <= 1919px) {
+      }
+
+      @media (1920px <= width <= 2600px) {
+        width: 100%;
+        font-size: 3rem;
+        margin-bottom: 2rem;
+        text-align: left;
+      }
+
+      @media (2661px <= width) {
+      }
     }
 
     p {
       font-family: var(--barlow);
       font-weight: 100;
-      font-size: 1.1rem;
       margin-bottom: 1rem;
       text-align: justify;
       opacity: 0;
+
+      @media (320px <= width <= 480px) and (max-height: 851px) {
+        font-size: 1rem;
+        width: 90%;
+      }
+
+      @media (320px <= width <= 480px) and (min-height: 852px) {
+        width: 90%;
+        font-size: 1.1rem;
+      }
+
+      @media (481px <= width <= 767px) {
+      }
+
+      @media (768px <= width <= 1023px) {
+      }
+
+      @media (1024px <= width <= 1199px) {
+      }
+
+      @media (1200px <= width <= 1919px) {
+      }
+
+      @media (1920px <= width <= 2600px) {
+        font-size: 1.1rem;
+      }
+
+      @media (2661px <= width) {
+      }
     }
 
     p:first-of-type {
@@ -57,57 +184,239 @@
   }
 
   .about-image {
-    width: 50%;
-    height: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 1rem;
     animation: fade 3s ease-in-out;
+    position: relative;
+
+    @media (320px <= width <= 480px) and (max-height: 851px) {
+      width: 90%;
+      height: 50%;
+    }
+
+    @media (320px <= width <= 480px) and (min-height: 852px) {
+      width: 90%;
+      height: 50%;
+    }
+
+    @media (481px <= width <= 767px) {
+    }
+
+    @media (768px <= width <= 1023px) {
+    }
+
+    @media (1024px <= width <= 1199px) {
+    }
+
+    @media (1200px <= width <= 1919px) {
+    }
+
+    @media (1920px <= width <= 2600px) {
+      width: 50%;
+      height: 100%;
+      padding: 1rem;
+    }
+
+    @media (2661px <= width) {
+    }
 
     .splash-left {
-      width: 80px;
-      height: 80px;
       position: relative;
-      left: -120px;
-      top: 130px;
       transition: all 5s ease-in-out;
+
+      @media (320px <= width <= 480px) and (max-height: 851px) {
+        width: 40px;
+        height: 40px;
+        left: -50px;
+        top: 70px;
+      }
+
+      @media (320px <= width <= 480px) and (min-height: 852px) {
+        width: 50px;
+        height: 50px;
+        left: -60px;
+        top: 80px;
+      }
+
+      @media (481px <= width <= 767px) {
+      }
+
+      @media (768px <= width <= 1023px) {
+      }
+
+      @media (1024px <= width <= 1199px) {
+      }
+
+      @media (1200px <= width <= 1919px) {
+      }
+
+      @media (1920px <= width <= 2600px) {
+        width: 80px;
+        height: 80px;
+        left: -120px;
+        top: 130px;
+      }
+
+      @media (2661px <= width) {
+      }
     }
 
     .splash-right {
-      width: 80px;
-      height: 80px;
       position: relative;
-      left: 320px;
-      top: 140px;
       z-index: -1;
       transition: all 5s ease-in-out;
+
+      @media (320px <= width <= 480px) and (max-height: 851px) {
+        width: 40px;
+        height: 40px;
+        left: 130px;
+        top: 90px;
+      }
+
+      @media (320px <= width <= 480px) and (min-height: 852px) {
+        width: 50px;
+        height: 50px;
+        left: 150px;
+        top: 90px;
+      }
+
+      @media (481px <= width <= 767px) {
+      }
+
+      @media (768px <= width <= 1023px) {
+      }
+
+      @media (1024px <= width <= 1199px) {
+      }
+
+      @media (1200px <= width <= 1919px) {
+      }
+
+      @media (1920px <= width <= 2600px) {
+        width: 80px;
+        height: 80px;
+        left: 320px;
+        top: 140px;
+      }
+
+      @media (2661px <= width) {
+      }
     }
 
     img {
-      width: 53%;
-      height: 95%;
-      position: absolute;
-      bottom: 0;
-      margin-left: 120px;
       filter: drop-shadow(0 15px 20px rgba(0, 0, 0, 0.45));
-
       transition: transform 0.3s ease-in-out;
+      position: absolute;
 
       &:hover {
-        transform: translateY(-6px) scale(1.03);
         filter: drop-shadow(0 15px 20px rgba(0, 0, 0, 0.65));
+
+        @media (320px <= width <= 480px) and (max-height: 851px) {
+          transform: translateY(-3px) scale(1.03);
+        }
+
+        @media (320px <= width <= 480px) and (min-height: 852px) {
+          transform: translateY(-3px) scale(1.03);
+        }
+
+        @media (481px <= width <= 767px) {
+        }
+
+        @media (768px <= width <= 1023px) {
+        }
+
+        @media (1024px <= width <= 1199px) {
+        }
+
+        @media (1200px <= width <= 1919px) {
+        }
+
+        @media (1920px <= width <= 2600px) {
+          transform: translateY(-6px) scale(1.03);
+        }
+
+        @media (2661px <= width) {
+        }
+      }
+
+      @media (320px <= width <= 480px) and (max-height: 851px) {
+        position: absolute;
+        width: 90%;
+        height: 250px;
+        bottom: 0;
+      }
+
+      @media (320px <= width <= 480px) and (min-height: 852px) {
+        position: absolute;
+        width: 100%;
+        height: 310px;
+        bottom: 0;
+      }
+
+      @media (481px <= width <= 767px) {
+      }
+
+      @media (768px <= width <= 1023px) {
+      }
+
+      @media (1024px <= width <= 1199px) {
+      }
+
+      @media (1200px <= width <= 1919px) {
+      }
+
+      @media (1920px <= width <= 2600px) {
+        width: 53%;
+        height: 95%;
+        bottom: 0;
+        margin-left: 120px;
+      }
+
+      @media (2661px <= width) {
       }
     }
 
     .about-bg {
-      width: 100%;
-      height: 110%;
-      position: relative;
-      left: 80px;
       bottom: 50px;
+      position: relative;
       z-index: -1;
+
+      @media (320px <= width <= 480px) and (max-height: 851px) {
+        width: 100%;
+        height: 100%;
+        left: 40px;
+        bottom: 50px;
+      }
+
+      @media (320px <= width <= 480px) and (min-height: 852px) {
+        width: 100%;
+        height: 100%;
+        left: 40px;
+        bottom: 20px;
+      }
+
+      @media (481px <= width <= 767px) {
+      }
+
+      @media (768px <= width <= 1023px) {
+      }
+
+      @media (1024px <= width <= 1199px) {
+      }
+
+      @media (1200px <= width <= 1919px) {
+      }
+
+      @media (1920px <= width <= 2600px) {
+        width: 100%;
+        height: 110%;
+        left: 80px;
+      }
+
+      @media (2661px <= width) {
+      }
     }
   }
 

@@ -1,0 +1,288 @@
+@media (320px <= width <= 480px) {
+  .countdown-container {
+    gap: 1rem;
+    padding: 1rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+    .number-container {
+      .number-bg {
+        width: 80px;
+        height: 80px;
+
+        .number {
+          font-size: 2rem;
+        }
+
+        .glass {
+          width: 70px;
+          height: 70px;
+        }
+      }
+
+      .title {
+        p {
+          font-size: 1rem;
+          margin-top: 5px;
+        }
+      }
+    }
+
+    p {
+      font-size: 1.2rem;
+    }
+  }
+}
+
+@media (768px <= width <= 1023px) {
+  .countdown-container {
+    .number-container {
+      gap: 1rem;
+      padding: 1rem;
+      margin-top: -10px;
+      margin-bottom: 10px;
+
+      .number-bg {
+        width: 70px;
+        height: 70px;
+        .number {
+          z-index: 3;
+        }
+
+        .glass {
+          width: 60px;
+          height: 60px;
+        }
+      }
+
+      .title {
+        p {
+          font-size: 1.3rem;
+          margin-top: -5px;
+        }
+      }
+    }
+
+    p {
+      font-size: 1.7rem;
+    }
+  }
+}
+
+@media (1024px <= width <= 1199px) {
+  .countdown-container {
+    .number-container {
+      gap: 1rem;
+      padding: 1rem;
+      margin-top: -10px;
+      margin-bottom: 10px;
+
+      .number-bg {
+        width: 80px;
+        height: 80px;
+        .number {
+          z-index: 3;
+        }
+
+        .glass {
+          width: 70px;
+          height: 70px;
+        }
+      }
+
+      .title {
+        p {
+          font-size: 1.3rem;
+          margin-top: -5px;
+        }
+      }
+    }
+
+    p {
+      font-size: 2rem;
+    }
+  }
+}
+
+@media (1200px <= width <= 1919px) {
+  .countdown-container {
+    .number-container {
+      gap: 1rem;
+      padding: 0.7rem;
+      margin-top: 15px;
+      margin-bottom: 10px;
+
+      .number-bg {
+        width: 60px;
+        height: 60px;
+        .number {
+          z-index: 3;
+        }
+
+        .glass {
+          width: 50px;
+          height: 50px;
+        }
+      }
+
+      .title {
+        p {
+          font-size: 1.2rem;
+          margin-top: -5px;
+        }
+      }
+    }
+
+    p {
+      font-size: 1.5rem;
+    }
+  }
+}
+
+@media (1920px <= width <= 2660px) {
+  .countdown-container {
+    gap: 2.5rem;
+    padding: 1rem;
+    margin-top: 15px;
+    margin-bottom: 10px;
+
+    .number-container {
+      .number-bg {
+        width: 110px;
+        height: 110px;
+
+        .number {
+          font-size: 3.5rem;
+        }
+
+        .glass {
+          width: 100px;
+          height: 100px;
+          top: 5px;
+          left: 5px;
+        }
+      }
+
+      .title {
+        p {
+          font-size: 1.2rem;
+          margin-top: 5px;
+        }
+      }
+    }
+
+    p {
+      font-size: 1.2rem;
+    }
+  }
+}
+
+@media (2601px <= width) {
+  .countdown-container {
+    gap: 3.5rem;
+    padding: 1rem;
+    margin-top: 50px;
+    margin-bottom: 10px;
+
+    .number-container {
+      .number-bg {
+        width: 130px;
+        height: 130px;
+
+        .number {
+          font-size: 3.5rem;
+        }
+
+        .glass {
+          width: 120px;
+          height: 120px;
+          top: 5px;
+          left: 5px;
+        }
+      }
+
+      .title {
+        p {
+          font-size: 2rem;
+          margin-top: 15px;
+        }
+      }
+    }
+
+    p {
+      font-size: 1.2rem;
+    }
+  }
+}
+
+.countdown-container {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+
+  .number-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: transparent;
+    opacity: 0;
+
+    .number-bg {
+      border-radius: 100%;
+      background: transparent;
+      border: 2px solid #ffffff50;
+      box-shadow: 0px 0px 15px rgba(255, 255, 255, 0.5);
+
+      .number {
+        font-family: var(--barlow);
+        color: var(--text);
+        position: relative;
+        z-index: 3;
+      }
+
+      .glass {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        border-radius: 100%;
+        top: 3px;
+        left: 3px;
+        background: transparent;
+        z-index: 2;
+
+        p {
+          font-family: var(--monserrat);
+        }
+      }
+    }
+
+    .title {
+      p {
+        color: var(--text);
+        font-family: var(--barlow);
+        font-weight: 300;
+        text-align: center;
+        letter-spacing: 0.2rem;
+      }
+    }
+  }
+}
+
+.countdown-container .number-container:nth-of-type(1) {
+  animation: fade 2s ease-in-out forwards;
+}
+
+.countdown-container .number-container:nth-of-type(2) {
+  animation: fade 2s ease-in-out 0.25s forwards;
+}
+
+.countdown-container .number-container:nth-of-type(3) {
+  animation: fade 2s ease-in-out 0.5s forwards;
+}
+
+.countdown-container .number-container:nth-of-type(4) {
+  animation: fade 2s ease-in-out 0.75s forwards;
+}
