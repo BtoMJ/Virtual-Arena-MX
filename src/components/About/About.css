@@ -1,12 +1,12 @@
 .about-container {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   position: fixed;
 
   @media (320px <= width <= 480px) and (max-height: 851px) {
     width: 90dvw;
-    height: 80dvh;
+    height: 85dvh;
     overflow-x: hidden;
     flex-direction: column-reverse;
     scrollbar-width: none; /* Firefox y navegadores modernos */
@@ -55,6 +55,7 @@
       width: 100%;
       align-items: center;
       overflow-y: scroll;
+      margin-top: 1rem;
       scrollbar-width: none; /* Firefox y navegadores modernos */
       -ms-overflow-style: none; /* Edge antiguo / IE */
     }
@@ -183,8 +184,8 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    animation: fade 3s ease-in-out;
     position: relative;
+    animation: fade 3s ease-in-out;
 
     @media (320px <= width <= 480px) and (max-height: 851px) {
       width: 90%;

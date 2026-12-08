@@ -1,17 +1,16 @@
-import { useState } from "react";
+// import { useState } from "react";
 import "./Services.css";
 
 function Services() {
-  const [isFlipped, setIsFlipped] = useState(false);
+  // const [isFlipped, setIsFlipped] = useState(false);
   return (
     <section>
       <div className="services-container">
         <h2>SERVICIOS</h2>
 
         <div className="services-list">
-          <div className="flip-card" onClick={() => setIsFlipped(!isFlipped)}>
+          {/* <div className="flip-card" onClick={() => setIsFlipped(!isFlipped)}>
             <div className={`flip-card-inner ${isFlipped ? "flipped" : ""}`}>
-              {/* Cara frontal */}
               <div className="flip-card-front">
                 <div className="service-title">
                   <h3>VR</h3>
@@ -22,7 +21,6 @@ function Services() {
                 </p>
               </div>
 
-              {/* Cara trasera */}
               <div className="flip-card-back">
                 <h3>Reverso</h3>
                 <p>
@@ -34,8 +32,9 @@ function Services() {
                 </p>
               </div>
             </div>
-          </div>
-          {/* <div className="service-item" >
+          </div> */}
+
+          <div className="service-item">
             <div className="service-title">
               <h3>VR</h3>
               <h4>Realidad Virtual</h4>
@@ -43,7 +42,8 @@ function Services() {
             <p className="service-description">
               Ven ... ponte las gafas y olvida la realidad!!
             </p>
-          </div> */}
+          </div>
+
           <div className="service-item">
             <div className="service-title">
               <h3>Activaciones</h3>
@@ -52,6 +52,7 @@ function Services() {
               Activaciones inolvidables para tu marca.
             </p>
           </div>
+
           <div className="service-item">
             <div className="service-title">
               <h3>Diseño VR xr</h3>
@@ -60,6 +61,7 @@ function Services() {
               Arquitectos de Realidades Extendidas (XR)
             </p>
           </div>
+
           <div className="service-item">
             <div className="service-title">
               <h3>Capacitación</h3>

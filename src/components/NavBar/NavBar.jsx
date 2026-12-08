@@ -67,7 +67,13 @@ function NavBar() {
         </nav>
       ) : (
         <nav className="nav-mobile-container">
-          <div className="nav-logo-mobile-container">
+          <div
+            className={
+              location.pathname === "/"
+                ? "nav-logo-mobile-container"
+                : "invisible"
+            }
+          >
             <NavLink to="/" end onClick={() => SetHiddenMenu((prev) => !prev)}>
               <img className="nav-logo-mobile" src={logo} alt="Logo" />
             </NavLink>

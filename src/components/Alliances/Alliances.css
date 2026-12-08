@@ -3,6 +3,7 @@
   align-items: center;
   justify-content: center;
   position: fixed;
+  overflow: hidden;
 
   @media (320px <= width <= 480px) and (max-height: 851px) {
     width: 90dvw;
@@ -10,6 +11,7 @@
     overflow-x: hidden;
     flex-direction: column-reverse;
     scrollbar-width: none; /* Firefox y navegadores modernos */
+    -ms-overflow-style: none; /* Edge antiguo / IE */
   }
 
   @media (320px <= width <= 480px) and (min-height: 852px) {
@@ -17,6 +19,7 @@
     height: 80dvh;
     overflow-x: hidden;
     flex-direction: column-reverse;
+    scrollbar-width: none; /* Firefox y navegadores modernos */
     -ms-overflow-style: none; /* Edge antiguo / IE */
   }
 

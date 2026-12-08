@@ -5,7 +5,6 @@ import About from "./components/About/About";
 import Home from "./components/Home/Home";
 import NavBar from "./components/NavBar/NavBar";
 import Services from "./components/Services/Services";
-// import Contact from "./components/Contact/Contact";
 
 import "./App.css";
 
@@ -22,7 +21,6 @@ function App() {
             <Route path="/nosotros" element={<About />} />
             <Route path="/alianzas" element={<Alliances />} />
             <Route path="/servicios" element={<Services />} />
-            {/* <Route path="/contacto" element={<Contact />} /> */}
           </Routes>
         </section>
       </div>

@@ -1,4 +1,40 @@
-@media (320px <= width <= 480px) {
+@media (320px <= width <= 480px) and (max-height: 851px) {
+  .countdown-container {
+    gap: 1rem;
+    padding: 1rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+    .number-container {
+      .number-bg {
+        width: 70px;
+        height: 70px;
+
+        .number {
+          font-size: 2rem;
+        }
+
+        .glass {
+          width: 60px;
+          height: 60px;
+        }
+      }
+
+      .title {
+        p {
+          font-size: 1rem;
+          margin-top: 5px;
+        }
+      }
+    }
+
+    p {
+      font-size: 1.2rem;
+    }
+  }
+}
+
+@media (320px <= width <= 480px) and (min-height: 852px) {
   .countdown-container {
     gap: 1rem;
     padding: 1rem;
