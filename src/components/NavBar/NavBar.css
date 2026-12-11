@@ -4,18 +4,20 @@
   display: flex;
   flex-direction: row;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   position: fixed;
   top: 0;
   z-index: 101;
 
+  @media (2661px <= width) {
+    height: 200px;
+  }
+
   .nav-logo-container {
-    width: 15%;
+    position: fixed;
+    left: 0;
 
     .nav-logo {
-      height: 90px;
-      margin-left: 100px;
-      margin-top: 30px;
       transition: all 0.3s ease-in-out;
       opacity: 0;
       animation: fade 2s ease-in-out 0.75s forwards;
@@ -24,25 +26,110 @@
         transform: scale(1.1);
         filter: drop-shadow(0px 15px 10px rgba(0, 0, 0, 0.4));
       }
+
+      @media (1200px <= width <= 1439px) {
+        height: 80px;
+        margin-left: 80px;
+        margin-top: 25px;
+      }
+
+      @media (1440px <= width <= 1919px) {
+        width: 15%;
+      }
+
+      @media (1920px <= width <= 2600px) {
+        height: 90px;
+        margin-left: 100px;
+        margin-top: 30px;
+      }
+
+      @media (2661px <= width) {
+        height: 160px;
+        margin-left: 210px;
+        margin-top: 80px;
+      }
     }
 
     .nav-logo-bg {
-      height: 180px;
       position: absolute;
       top: 0;
       left: 0;
       z-index: -2;
       animation: slide-in-left 1s ease-in-out;
+
+      @media (320px <= width <= 480px) and (max-height: 851px) {
+      }
+
+      @media (320px <= width <= 480px) and (min-height: 852px) {
+      }
+
+      @media (481px <= width <= 767px) {
+      }
+
+      @media (768px <= width <= 1023px) {
+      }
+
+      @media (1024px <= width <= 1199px) {
+      }
+
+      @media (1200px <= width <= 1439px) {
+        height: 150px;
+      }
+
+      @media (1440px <= width <= 1919px) {
+        height: 150px;
+      }
+
+      @media (1920px <= width <= 2600px) {
+        height: 180px;
+      }
+
+      @media (2661px <= width) {
+        height: 350px;
+      }
     }
 
     .nav-logo-bg-pattern {
-      height: 220px;
       position: absolute;
-      top: -40px;
-      left: 60px;
       z-index: -1;
       opacity: 0;
       animation: fade 1s ease-in-out 0.5s forwards;
+
+      @media (768px <= width <= 1023px) {
+        height: 220px;
+        top: -40px;
+        left: 60px;
+      }
+
+      @media (1024px <= width <= 1199px) {
+        height: 220px;
+        top: -40px;
+        left: 60px;
+      }
+
+      @media (1200px <= width <= 1439px) {
+        height: 190px;
+        top: -40px;
+        left: 50px;
+      }
+
+      @media (1440px <= width <= 1919px) {
+        height: 220px;
+        top: -40px;
+        left: 60px;
+      }
+
+      @media (1920px <= width <= 2600px) {
+        height: 220px;
+        top: -40px;
+        left: 60px;
+      }
+
+      @media (2661px <= width) {
+        height: 420px;
+        top: -40px;
+        left: 110px;
+      }
     }
   }
 
@@ -66,6 +153,11 @@
         transition: all 0.5s ease-in-out;
         position: relative;
         transition: all 0.3s ease-in-out;
+
+        @media (2661px <= width) {
+          font-size: 4rem;
+          margin: 0 80px;
+        }
 
         &:hover {
           text-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);

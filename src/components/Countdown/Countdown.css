@@ -79,15 +79,15 @@
       margin-bottom: 10px;
 
       .number-bg {
-        width: 70px;
-        height: 70px;
+        width: 90px;
+        height: 90px;
         .number {
           z-index: 3;
         }
 
         .glass {
-          width: 60px;
-          height: 60px;
+          width: 80px;
+          height: 80px;
         }
       }
 
@@ -100,7 +100,7 @@
     }
 
     p {
-      font-size: 1.7rem;
+      font-size: 2.5rem;
     }
   }
 }
@@ -109,8 +109,43 @@
   .countdown-container {
     .number-container {
       gap: 1rem;
-      padding: 1rem;
+      padding: 1.5rem;
       margin-top: -10px;
+      margin-bottom: 10px;
+
+      .number-bg {
+        width: 110px;
+        height: 110px;
+        .number {
+          z-index: 3;
+        }
+
+        .glass {
+          width: 100px;
+          height: 100px;
+        }
+      }
+
+      .title {
+        p {
+          font-size: 1.3rem;
+          margin-top: -5px;
+        }
+      }
+    }
+
+    p {
+      font-size: 3rem;
+    }
+  }
+}
+
+@media (1200px <= width <= 1439px) {
+  .countdown-container {
+    .number-container {
+      gap: 1rem;
+      padding: 0.7rem;
+      margin-top: 5px;
       margin-bottom: 10px;
 
       .number-bg {
@@ -128,19 +163,19 @@
 
       .title {
         p {
-          font-size: 1.3rem;
+          font-size: 1.2rem;
           margin-top: -5px;
         }
       }
     }
 
     p {
-      font-size: 2rem;
+      font-size: 2.2rem;
     }
   }
 }
 
-@media (1200px <= width <= 1919px) {
+@media (1440px <= width <= 1919px) {
   .countdown-container {
     .number-container {
       gap: 1rem;
@@ -149,15 +184,15 @@
       margin-bottom: 10px;
 
       .number-bg {
-        width: 60px;
-        height: 60px;
+        width: 90px;
+        height: 90px;
         .number {
           z-index: 3;
         }
 
         .glass {
-          width: 50px;
-          height: 50px;
+          width: 80px;
+          height: 80px;
         }
       }
 
@@ -170,7 +205,7 @@
     }
 
     p {
-      font-size: 1.5rem;
+      font-size: 2.5rem;
     }
   }
 }
@@ -184,16 +219,16 @@
 
     .number-container {
       .number-bg {
-        width: 110px;
-        height: 110px;
+        width: 90px;
+        height: 90px;
 
         .number {
-          font-size: 3.5rem;
+          font-size: 3rem;
         }
 
         .glass {
-          width: 100px;
-          height: 100px;
+          width: 80px;
+          height: 80px;
           top: 5px;
           left: 5px;
         }
@@ -201,37 +236,37 @@
 
       .title {
         p {
-          font-size: 1.2rem;
+          font-size: 1rem;
           margin-top: 5px;
         }
       }
     }
 
     p {
-      font-size: 1.2rem;
+      font-size: 1rem;
     }
   }
 }
 
 @media (2601px <= width) {
   .countdown-container {
-    gap: 3.5rem;
+    gap: 5.5rem;
     padding: 1rem;
     margin-top: 50px;
     margin-bottom: 10px;
 
     .number-container {
       .number-bg {
-        width: 130px;
-        height: 130px;
+        width: 160px;
+        height: 160px;
 
         .number {
-          font-size: 3.5rem;
+          font-size: 5rem;
         }
 
         .glass {
-          width: 120px;
-          height: 120px;
+          width: 150px;
+          height: 150px;
           top: 5px;
           left: 5px;
         }
@@ -239,14 +274,14 @@
 
       .title {
         p {
-          font-size: 2rem;
+          font-size: 2.5rem;
           margin-top: 15px;
         }
       }
     }
 
     p {
-      font-size: 1.2rem;
+      font-size: 2rem;
     }
   }
 }

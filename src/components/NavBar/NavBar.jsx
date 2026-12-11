@@ -18,9 +18,13 @@ function NavBar() {
 
   return (
     <>
-      {anchoViewport > 451 ? (
+      {anchoViewport > 1033 ? (
         <nav className="nav-container">
-          <div className="nav-logo-container">
+          <div
+            className={
+              location.pathname === "/" ? "nav-logo-container" : "invisible"
+            }
+          >
             <NavLink to="/" end>
               <img className="nav-logo" src={logo} alt="Logo" />
             </NavLink>
@@ -97,7 +101,7 @@ function NavBar() {
           </div>
         </nav>
       )}
-      <div className={hiddenMenu === true ? "modal" : "hidden"}>
+      <div className={hiddenMenu === true ? "modal" : "invisible"}>
         <div className="close-container">
           <MdClose
             className="icon-close"
