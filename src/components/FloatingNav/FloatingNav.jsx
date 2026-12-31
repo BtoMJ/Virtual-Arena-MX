@@ -1,14 +1,11 @@
 import { useState } from "react";
 import { IoLogoInstagram } from "react-icons/io5";
-import {
-  FaFacebookSquare,
-  FaWhatsapp,
-  FaPhoneAlt,
-  FaEnvelope,
-} from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
+import { FaFacebookSquare, FaWhatsapp } from "react-icons/fa";
+import { BiSolidMessageDetail } from "react-icons/bi";
+import { IoMdInformationCircle } from "react-icons/io";
+import { IoLocation } from "react-icons/io5";
 import socialicon from "../../assets/home/socialicon.png";
-import bot from "../../assets/home/socialiconbot.png";
+// import bot from "../../assets/home/socialiconbot.png";
 import "./FloatingNav.css";
 
 function FloatingNav() {
@@ -19,7 +16,7 @@ function FloatingNav() {
     const nav = document.getElementById("floating-nav-container");
     visible
       ? Object.assign(nav.style, {
-          right: "-300px",
+          right: "-235px",
           transform: "translateX(0px)",
           transition: "right 1.5s ease-in-out",
         })
@@ -35,7 +32,7 @@ function FloatingNav() {
     const nav = document.getElementById("floating-nav-2-container");
     visible
       ? Object.assign(nav.style, {
-          right: "-145px",
+          right: "-95px",
           transform: "translateX(0px)",
           transition: "right 1s ease-in-out",
         })
@@ -59,6 +56,7 @@ function FloatingNav() {
             className="social-icon-item"
             href="https://www.instagram.com/virtual_arena_mx/?hl=es-la"
             target="_blank"
+            rel="noopener noreferrer"
           >
             <IoLogoInstagram />
           </a>
@@ -66,16 +64,11 @@ function FloatingNav() {
             className="social-icon-item"
             href="https://www.facebook.com/virtualarenamx"
             target="_blank"
+            rel="noopener noreferrer"
           >
             <FaFacebookSquare />
           </a>
-          <a
-            className="social-icon-item"
-            href="https://twitter.com/virtualarenamx"
-            target="_blank"
-          >
-            <FaXTwitter />
-          </a>
+
           <p>@virtual_arena_mx</p>
         </div>
       </nav>
@@ -85,22 +78,24 @@ function FloatingNav() {
           className="floating-nav-2-container"
           onClick={handleShow2}
         >
-          <FaWhatsapp className="social-icon-2" />
+          <IoMdInformationCircle className="social-icon-2-item" />
           <a
-            className="social-icon-2-item"
-            href="https://www.instagram.com/virtual_arena_mx/?hl=es-la"
+            href="https://wa.me/5215612446161"
             target="_blank"
+            rel="noopener noreferrer"
           >
-            <FaPhoneAlt />
+            <FaWhatsapp className="social-icon-2" />
           </a>
           <a
-            className="social-icon-2-item"
-            href="https://www.facebook.com/virtualarenamx"
+            className="social-icon-2"
+            href="https://maps.app.goo.gl/6DE8unxGFpAiDaHR8"
             target="_blank"
+            rel="noopener noreferrer"
           >
-            <FaEnvelope />
+            <IoLocation />
           </a>
-          <img className="social-icon-img" src={bot} alt="Bot Icon" />
+
+          {/* <img className="social-icon-img" src={bot} alt="Bot Icon" /> */}
         </div>
       </nav>
     </>

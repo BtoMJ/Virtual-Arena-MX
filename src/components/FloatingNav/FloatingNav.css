@@ -1,5 +1,5 @@
 .floating-nav-container {
-  width: 345px;
+  width: 280px;
   height: 40px;
   border-radius: 10px;
   padding: 0.5rem;
@@ -8,12 +8,39 @@
   align-items: center;
   justify-content: flex-start;
   position: fixed;
-  right: -300px;
+  right: -235px;
   top: 1.5rem;
   cursor: pointer;
   box-shadow: 0px 7px 15px rgba(0, 0, 0, 0.3);
   animation: fade 2s ease-in-out forwards;
   opacity: 0;
+
+  @media (320px <= width <= 480px) and (max-height: 851px) {
+  }
+
+  @media (320px <= width <= 480px) and (min-height: 852px) {
+  }
+
+  @media (481px <= width <= 767px) {
+  }
+
+  @media (768px <= width <= 1023px) {
+  }
+
+  @media (1024px <= width <= 1199px) {
+  }
+
+  @media (1200px <= width <= 1439px) {
+  }
+
+  @media (1440px <= width <= 1919px) {
+  }
+
+  @media (1920px <= width <= 2600px) {
+  }
+
+  @media (2661px <= width) {
+  }
 
   .social-icon {
     height: 30px;
@@ -33,7 +60,7 @@
 }
 
 .floating-nav-2-container {
-  width: 190px;
+  width: 140px;
   height: 40px;
   border-radius: 10px;
   padding: 0.5rem;
@@ -42,7 +69,7 @@
   align-items: center;
   justify-content: flex-start;
   position: fixed;
-  right: -145px;
+  right: -95px;
   top: 4.3rem;
   cursor: pointer;
   box-shadow: 0px 7px 15px rgba(0, 0, 0, 0.3);
@@ -52,15 +79,16 @@
 
   .social-icon-2 {
     font-size: 1.5rem;
-    margin-right: 7px;
+    margin-right: 12px;
     color: var(--social-1);
+    margin-top: 5px;
   }
 
   .social-icon-2-item {
-    font-size: 1.3rem;
+    font-size: 1.7rem;
     color: var(--social-1);
-    margin: 0 7px;
-    margin-top: 5px;
+    margin-right: 12px;
+    /* margin-top: 5px; */
   }
 
   .social-icon-img {

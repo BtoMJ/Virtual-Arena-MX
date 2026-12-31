@@ -323,6 +323,28 @@
           bottom: 10px;
         }
       }
+
+      .wp-link {
+        display: flex;
+        align-items: center;
+        color: var(--text);
+        text-decoration: none;
+        position: absolute;
+        bottom: -100px;
+        padding: 5px 25px;
+        border: 1px solid var(--text);
+        border-radius: 50px;
+        transition: 0.5s all ease-in-out;
+
+        &:hover {
+          transform: scale(1.05);
+        }
+
+        .img-more-info {
+          width: 25px;
+          margin-left: 10px;
+        }
+      }
     }
 
     .service-item:nth-child(1) {
